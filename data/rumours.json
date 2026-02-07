@@ -1,0 +1,320 @@
+[
+  {
+    "id": "10000001",
+    "title": "พบวัคซีนปลอมในโรงพยาบาลรัฐ",
+    "source": "Facebook Group",
+    "created_date": "2024-01-15",
+    "credibility_score": 3.2,
+    "status": "panic",
+    "verified": false,
+    "verification_result": "null",
+    "report_count": 5,
+    "reports": [
+      {
+        "user_id": "U001",
+        "rumour_id": "10000001",
+        "report_date": "2024-01-15",
+        "report_type": "ข้อมูลเท็จ"
+      },
+      {
+        "user_id": "U003",
+        "rumour_id": "10000001",
+        "report_date": "2024-01-15",
+        "report_type": "บิดเบือน"
+      },
+      {
+        "user_id": "U005",
+        "rumour_id": "10000001",
+        "report_date": "2024-01-16",
+        "report_type": "ปลุกปั่น"
+      },
+      {
+        "user_id": "U007",
+        "rumour_id": "10000001",
+        "report_date": "2024-01-16",
+        "report_type": "ข้อมูลเท็จ"
+      },
+      {
+        "user_id": "U009",
+        "rumour_id": "10000001",
+        "report_date": "2024-01-17",
+        "report_type": "ปลุกปั่น"
+      }
+    ]
+  },
+  {
+    "id": "10000002",
+    "title": "ราคาน้ำมันจะขึ้นเป็น 100 บาทต่อลิตร",
+    "source": "Twitter",
+    "created_date": "2024-01-16",
+    "credibility_score": 2.1,
+    "status": "panic",
+    "verified": false,
+    "verification_result": "null",
+    "report_count": 5,
+    "reports": [
+      {
+        "user_id": "U001",
+        "rumour_id": "10000002",
+        "report_date": "2024-01-16",
+        "report_type": "ปลุกปั่น"
+      },
+      {
+        "user_id": "U003",
+        "rumour_id": "10000002",
+        "report_date": "2024-01-16",
+        "report_type": "ข้อมูลเท็จ"
+      },
+      {
+        "user_id": "U006",
+        "rumour_id": "10000002",
+        "report_date": "2024-01-17",
+        "report_type": "บิดเบือน"
+      },
+      {
+        "user_id": "U008",
+        "rumour_id": "10000002",
+        "report_date": "2024-01-17",
+        "report_type": "ปลุกปั่น"
+      },
+      {
+        "user_id": "U010",
+        "rumour_id": "10000002",
+        "report_date": "2024-01-18",
+        "report_type": "ข้อมูลเท็จ"
+      }
+    ]
+  },
+  {
+    "id": "10000003",
+    "title": "พบสารพิษในน้ำประปา",
+    "source": "LINE Group",
+    "created_date": "2024-01-17",
+    "credibility_score": 4.5,
+    "status": "panic",
+    "verified": false,
+    "verification_result": "null",
+    "report_count": 4,
+    "reports": [
+      {
+        "user_id": "U005",
+        "rumour_id": "10000003",
+        "report_date": "2024-01-17",
+        "report_type": "ข้อมูลเท็จ"
+      },
+      {
+        "user_id": "U007",
+        "rumour_id": "10000003",
+        "report_date": "2024-01-18",
+        "report_type": "บิดเบือน"
+      },
+      {
+        "user_id": "U001",
+        "rumour_id": 10000003,
+        "report_date": "2026-02-07",
+        "report_type": "ปลุกปั่น"
+      },
+      {
+        "user_id": "U010",
+        "rumour_id": 10000003,
+        "report_date": "2026-02-07",
+        "report_type": "ปลุกปั่น"
+      }
+    ]
+  },
+  {
+    "id": "10000004",
+    "title": "ธนาคารจะปิดทำการทั้งหมดสัปดาห์หน้า",
+    "source": "TikTok",
+    "created_date": "2024-01-18",
+    "credibility_score": 1.8,
+    "status": "panic",
+    "verified": true,
+    "verification_result": "เท็จ",
+    "report_count": 5,
+    "reports": [
+      {
+        "user_id": "U002",
+        "rumour_id": "10000004",
+        "report_date": "2024-01-18",
+        "report_type": "ปลุกปั่น"
+      },
+      {
+        "user_id": "U004",
+        "rumour_id": "10000004",
+        "report_date": "2024-01-18",
+        "report_type": "ข้อมูลเท็จ"
+      },
+      {
+        "user_id": "U006",
+        "rumour_id": "10000004",
+        "report_date": "2024-01-19",
+        "report_type": "ปลุกปั่น"
+      },
+      {
+        "user_id": "U008",
+        "rumour_id": "10000004",
+        "report_date": "2024-01-19",
+        "report_type": "ข้อมูลเท็จ"
+      },
+      {
+        "user_id": "U011",
+        "rumour_id": "10000004",
+        "report_date": "2024-01-20",
+        "report_type": "บิดเบือน"
+      }
+    ]
+  },
+  {
+    "id": "10000005",
+    "title": "พบเชื้อไวรัสใหม่แพร่ระบาดในกรุงเทพ",
+    "source": "Facebook",
+    "created_date": "2024-01-19",
+    "credibility_score": 3.7,
+    "status": "panic",
+    "verified": true,
+    "verification_result": "เท็จ",
+    "report_count": 5,
+    "reports": [
+      {
+        "user_id": "U001",
+        "rumour_id": "10000005",
+        "report_date": "2024-01-19",
+        "report_type": "ปลุกปั่น"
+      },
+      {
+        "user_id": "U003",
+        "rumour_id": "10000005",
+        "report_date": "2024-01-19",
+        "report_type": "ข้อมูลเท็จ"
+      },
+      {
+        "user_id": "U005",
+        "rumour_id": "10000005",
+        "report_date": "2024-01-20",
+        "report_type": "บิดเบือน"
+      },
+      {
+        "user_id": "U012",
+        "rumour_id": "10000005",
+        "report_date": "2024-01-20",
+        "report_type": "ปลุกปั่น"
+      },
+      {
+        "user_id": "U013",
+        "rumour_id": "10000005",
+        "report_date": "2024-01-21",
+        "report_type": "ข้อมูลเท็จ"
+      }
+    ]
+  },
+  {
+    "id": "10000006",
+    "title": "รัฐบาลจะแจกเงินดิจิทัลเพิ่ม 20000 บาท",
+    "source": "Twitter",
+    "created_date": "2024-01-20",
+    "credibility_score": 5.2,
+    "status": "normal",
+    "verified": false,
+    "verification_result": "null",
+    "report_count": 1
+  },
+  {
+    "id": "10000007",
+    "title": "พบงูเหลือมยักษ์ในคลองกรุงเทพ",
+    "source": "Instagram",
+    "created_date": "2024-01-21",
+    "credibility_score": 6.1,
+    "status": "normal",
+    "verified": true,
+    "verification_result": "จริง",
+    "report_count": 2,
+    "reports": [
+      {
+        "user_id": "U008",
+        "rumour_id": "10000007",
+        "report_date": "2024-01-21",
+        "report_type": "ข้อมูลเท็จ"
+      },
+      {
+        "user_id": "U001",
+        "rumour_id": 10000007,
+        "report_date": "2026-02-07",
+        "report_type": "ข้อมูลเท็จ"
+      }
+    ]
+  },
+  {
+    "id": "10000008",
+    "title": "ห้างสรรพสินค้าใหญ่จะปิดตัวถาวร",
+    "source": "Facebook",
+    "created_date": "2024-01-22",
+    "credibility_score": 2.9,
+    "status": "normal",
+    "verified": true,
+    "verification_result": "เท็จ",
+    "report_count": 1,
+    "reports": [
+      {
+        "user_id": "U010",
+        "rumour_id": "10000008",
+        "report_date": "2024-01-22",
+        "report_type": "บิดเบือน"
+      }
+    ]
+  },
+  {
+    "id": "10000009",
+    "title": "พบแผ่นดินไหวครั้งใหญ่จะเกิดในกรุงเทพ",
+    "source": "LINE",
+    "created_date": "2024-01-23",
+    "credibility_score": 1.5,
+    "status": "panic",
+    "verified": false,
+    "verification_result": "null",
+    "report_count": 5,
+    "reports": [
+      {
+        "user_id": "U002",
+        "rumour_id": "10000009",
+        "report_date": "2024-01-23",
+        "report_type": "ปลุกปั่น"
+      },
+      {
+        "user_id": "U004",
+        "rumour_id": "10000009",
+        "report_date": "2024-01-23",
+        "report_type": "ข้อมูลเท็จ"
+      },
+      {
+        "user_id": "U007",
+        "rumour_id": "10000009",
+        "report_date": "2024-01-24",
+        "report_type": "ปลุกปั่น"
+      },
+      {
+        "user_id": "U009",
+        "rumour_id": "10000009",
+        "report_date": "2024-01-24",
+        "report_type": "บิดเบือน"
+      },
+      {
+        "user_id": "U011",
+        "rumour_id": "10000009",
+        "report_date": "2024-01-25",
+        "report_type": "ข้อมูลเท็จ"
+      }
+    ]
+  },
+  {
+    "id": "10000010",
+    "title": "มีการปิดกั้นถนนทุกสายทางเข้ากรุงเทพ",
+    "source": "Twitter",
+    "created_date": "2024-01-24",
+    "credibility_score": 3.4,
+    "status": "normal",
+    "verified": false,
+    "verification_result": "null",
+    "report_count": 1
+  }
+]

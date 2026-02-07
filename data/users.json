@@ -1,0 +1,92 @@
+[
+  {
+    "id": "U001",
+    "name": "สมชาย ใจดี",
+    "role": "user",
+    "password": "1234"
+  },
+  {
+    "id": "U002",
+    "name": "สมหญิง รักษ์ดี",
+    "role": "verifier",
+    "password": "1234"
+  },
+  {
+    "id": "U003",
+    "name": "วิชัย เจริญสุข",
+    "role": "user",
+    "password": "1234"
+  },
+  {
+    "id": "U004",
+    "name": "นภา สว่างดี",
+    "role": "verifier",
+    "password": "1234"
+  },
+  {
+    "id": "U005",
+    "name": "ประยุทธ์ ซื่อสัตย์",
+    "role": "user",
+    "password": "1234"
+  },
+  {
+    "id": "U006",
+    "name": "วรรณา มีสุข",
+    "role": "user",
+    "password": "1234"
+  },
+  {
+    "id": "U007",
+    "name": "สุรชัย ดีมาก",
+    "role": "user",
+    "password": "1234"
+  },
+  {
+    "id": "U008",
+    "name": "อรุณี สดใส",
+    "role": "user",
+    "password": "1234"
+  },
+  {
+    "id": "U009",
+    "name": "ธนา รุ่งเรือง",
+    "role": "verifier",
+    "password": "1234"
+  },
+  {
+    "id": "U010",
+    "name": "มานี ใจบุญ",
+    "role": "user",
+    "password": "1234"
+  },
+  {
+    "id": "U011",
+    "name": "ชัยวัฒน์ เพียรพยายาม",
+    "role": "user",
+    "password": "1234"
+  },
+  {
+    "id": "U012",
+    "name": "ปิยะ สุขสันต์",
+    "role": "user",
+    "password": "1234"
+  },
+  {
+    "id": "U013",
+    "name": "รัตนา มั่นคง",
+    "role": "user",
+    "password": "1234"
+  },
+  {
+    "id": "U014",
+    "name": "กิตติ ชาญฉลาด",
+    "role": "verifier",
+    "password": "1234"
+  },
+  {
+    "id": "U015",
+    "name": "สุดา เรียบร้อย",
+    "role": "user",
+    "password": "1234"
+  }
+]

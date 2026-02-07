@@ -1,0 +1,236 @@
+[
+  {
+    "user_id": "U001",
+    "rumour_id": "10000001",
+    "report_date": "2024-01-15",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U003",
+    "rumour_id": "10000001",
+    "report_date": "2024-01-15",
+    "report_type": "บิดเบือน"
+  },
+  {
+    "user_id": "U005",
+    "rumour_id": "10000001",
+    "report_date": "2024-01-16",
+    "report_type": "ปลุกปั่น"
+  },
+  {
+    "user_id": "U007",
+    "rumour_id": "10000001",
+    "report_date": "2024-01-16",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U009",
+    "rumour_id": "10000001",
+    "report_date": "2024-01-17",
+    "report_type": "ปลุกปั่น"
+  },
+  {
+    "user_id": "U001",
+    "rumour_id": "10000002",
+    "report_date": "2024-01-16",
+    "report_type": "ปลุกปั่น"
+  },
+  {
+    "user_id": "U003",
+    "rumour_id": "10000002",
+    "report_date": "2024-01-16",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U006",
+    "rumour_id": "10000002",
+    "report_date": "2024-01-17",
+    "report_type": "บิดเบือน"
+  },
+  {
+    "user_id": "U008",
+    "rumour_id": "10000002",
+    "report_date": "2024-01-17",
+    "report_type": "ปลุกปั่น"
+  },
+  {
+    "user_id": "U010",
+    "rumour_id": "10000002",
+    "report_date": "2024-01-18",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U005",
+    "rumour_id": "10000003",
+    "report_date": "2024-01-17",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U007",
+    "rumour_id": "10000003",
+    "report_date": "2024-01-18",
+    "report_type": "บิดเบือน"
+  },
+  {
+    "user_id": "U002",
+    "rumour_id": "10000004",
+    "report_date": "2024-01-18",
+    "report_type": "ปลุกปั่น"
+  },
+  {
+    "user_id": "U004",
+    "rumour_id": "10000004",
+    "report_date": "2024-01-18",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U006",
+    "rumour_id": "10000004",
+    "report_date": "2024-01-19",
+    "report_type": "ปลุกปั่น"
+  },
+  {
+    "user_id": "U008",
+    "rumour_id": "10000004",
+    "report_date": "2024-01-19",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U011",
+    "rumour_id": "10000004",
+    "report_date": "2024-01-20",
+    "report_type": "บิดเบือน"
+  },
+  {
+    "user_id": "U001",
+    "rumour_id": "10000005",
+    "report_date": "2024-01-19",
+    "report_type": "ปลุกปั่น"
+  },
+  {
+    "user_id": "U003",
+    "rumour_id": "10000005",
+    "report_date": "2024-01-19",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U005",
+    "rumour_id": "10000005",
+    "report_date": "2024-01-20",
+    "report_type": "บิดเบือน"
+  },
+  {
+    "user_id": "U012",
+    "rumour_id": "10000005",
+    "report_date": "2024-01-20",
+    "report_type": "ปลุกปั่น"
+  },
+  {
+    "user_id": "U013",
+    "rumour_id": "10000005",
+    "report_date": "2024-01-21",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U006",
+    "rumour_id": "10000006",
+    "report_date": "2024-01-20",
+    "report_type": "บิดเบือน"
+  },
+  {
+    "user_id": "U008",
+    "rumour_id": "10000007",
+    "report_date": "2024-01-21",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U010",
+    "rumour_id": "10000008",
+    "report_date": "2024-01-22",
+    "report_type": "บิดเบือน"
+  },
+  {
+    "user_id": "U002",
+    "rumour_id": "10000009",
+    "report_date": "2024-01-23",
+    "report_type": "ปลุกปั่น"
+  },
+  {
+    "user_id": "U004",
+    "rumour_id": "10000009",
+    "report_date": "2024-01-23",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U007",
+    "rumour_id": "10000009",
+    "report_date": "2024-01-24",
+    "report_type": "ปลุกปั่น"
+  },
+  {
+    "user_id": "U009",
+    "rumour_id": "10000009",
+    "report_date": "2024-01-24",
+    "report_type": "บิดเบือน"
+  },
+  {
+    "user_id": "U011",
+    "rumour_id": "10000009",
+    "report_date": "2024-01-25",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U012",
+    "rumour_id": "10000010",
+    "report_date": "2024-01-24",
+    "report_type": "บิดเบือน"
+  },
+  {
+    "user_id": "U001",
+    "rumour_id": 10000007,
+    "report_date": "2026-02-07",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U001",
+    "rumour_id": 10000003,
+    "report_date": "2026-02-07",
+    "report_type": "ปลุกปั่น"
+  },
+  {
+    "user_id": "U010",
+    "rumour_id": 10000003,
+    "report_date": "2026-02-07",
+    "report_type": "ปลุกปั่น"
+  },
+  {
+    "user_id": "U002",
+    "rumour_id": 10000010,
+    "report_date": "2026-02-07",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U015",
+    "rumour_id": 10000001,
+    "report_date": "2026-02-07",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U001",
+    "rumour_id": 10000006,
+    "report_date": "2026-02-07",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U001",
+    "rumour_id": 10000010,
+    "report_date": "2026-02-07",
+    "report_type": "ข้อมูลเท็จ"
+  },
+  {
+    "user_id": "U015",
+    "rumour_id": 10000003,
+    "report_date": "2026-02-07",
+    "report_type": "ข้อมูลเท็จ"
+  }
+]
